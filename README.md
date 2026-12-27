@@ -107,11 +107,11 @@ sudo apt install -y python3 git
 
 Clone the repository
 
-git clone https://github.com/Hackerscolonyofficial/HCO-SECRET-SENTINEL.git
+git clone https://github.com/OFFICIALcybersatyam27/SRY-SECRET-SENTINEL.git
 
 Navigate to the source directory
 
-cd HCO-SECRET-SENTINEL
+cd SRY-SECRET-SENTINEL
 
 Launch the engine
 
